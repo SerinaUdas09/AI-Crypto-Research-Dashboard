@@ -143,20 +143,13 @@ npm run dev
 
 ## Screenshots
 
-### Market Overview
-*Real-time price data with interactive candlestick charts and watchlist*
-
-### Technical Analysis
-*Advanced charting with 6 technical indicators, toggle controls, and individual panels*
-
-### AI Research Assistant
-*Deterministic rules-based analysis with signals, risk factors, scenarios, and key levels*
-
-### Paper Trading
-*Virtual trading with order management, position tracking, and P&L*
-
-### Risk Analysis
-*Comprehensive risk metrics: volatility, VaR, drawdown, Sharpe, correlation matrix*
+![Market Overview](screenshots/market-overview.png)
+![Technical Analysis](screenshots/technical-analysis.png)
+![Backtesting](screenshots/backtesting.png)
+![Paper Trading](screenshots/paper-trading.png)
+![Risk Analysis](screenshots/risk-analysis.png)
+![AI Assistant](screenshots/ai-assistant.png)
+![Settings](screenshots/settings.png)
 
 ## Limitations
 
